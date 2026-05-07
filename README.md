@@ -63,3 +63,5 @@ portfolio-template/
 ## 📄 License
 
 MIT
+
+<!-- Portfolio Template by Varij Singh -->
