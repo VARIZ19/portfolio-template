@@ -65,3 +65,5 @@ portfolio-template/
 MIT
 
 <!-- Portfolio Template by Varij Singh -->
+
+<!-- v1.0 -->
