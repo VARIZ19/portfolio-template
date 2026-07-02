@@ -1,69 +1,16 @@
-# 🧑‍💻 Portfolio Template
+# React + Vite
 
-[![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-template-variz.vercel.app)
-[![HTML](https://img.shields.io/badge/Built_with-HTML_CSS_JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-> **Minimal, dark-mode portfolio** — single-page, lightweight, GitHub contribution graph, and responsive design.
+Currently, two official plugins are available:
 
----
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## ✨ Features
+## React Compiler
 
-- 🌗 **Dark / Light theme toggle** — one-click switch
-- 📊 **GitHub contribution graph** — auto-rendered
-- 🎯 **Tabbed navigation** — Projects, About, Stack
-- 🏷️ **Live/WIP badges** on projects
-- 📱 **Fully responsive** — mobile-first design
-- ⚡ **Single HTML file** — zero dependencies, zero build step
-- 🎨 **Inter font** — clean, modern typography
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 🚀 Deploy
+## Expanding the Oxlint configuration
 
-### Vercel (recommended)
-
-```bash
-npm i -g vercel
-vercel --prod
-```
-
-### Manual
-
-Just open `index.html` in any browser — it's completely self-contained.
-
-## 🛠️ Customisation
-
-Edit `index.html`:
-
-| Section | What to change |
-|---------|---------------|
-| `.avatar img` | Your profile photo (base64 or URL) |
-| `.pname` | Your name |
-| `.prole` | Your title / role |
-| `.pbio` | Bio paragraph |
-| `.social-row` | Social links (GitHub, LinkedIn, Twitter, etc.) |
-| `.pcard` blocks | Your projects |
-| `.stacks` section | Your tech stack |
-
-## 📁 Structure
-
-```
-portfolio-template/
-├── index.html    # Everything lives here
-├── README.md
-└── LICENSE
-```
-
-## 👤 Author
-
-**Varij Singh** — Automation Engineer
-- 🌐 [variz.vercel.app](https://variz.vercel.app)
-- 📧 [singh.variz19@gmail.com](mailto:singh.variz19@gmail.com)
-- 🐙 [github.com/VARIZ19](https://github.com/VARIZ19)
-
-## 📄 License
-
-MIT
-
-<!-- Portfolio Template by Varij Singh -->
-
-<!-- v1.0 -->
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.

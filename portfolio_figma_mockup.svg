@@ -1,0 +1,334 @@
+<svg width="1180" height="980" viewBox="0 0 1180 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stylesheet for Fonts -->
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:ital,wght@0,500;1,500&amp;display=swap');
+      
+      .title-font { font-family: 'Space Grotesk', sans-serif; font-weight: 800; }
+      .body-font { font-family: 'Inter', sans-serif; }
+      .mono-font { font-family: 'JetBrains Mono', monospace; font-weight: 500; }
+      
+      .card-bg { fill: #141414; stroke: #242424; stroke-width: 1; rx: 18px; }
+      .card-hover-effect { filter: drop-shadow(0px 12px 40px rgba(0,0,0,0.5)); }
+      .tag-bg { fill: rgba(255,255,255,0.07); stroke: rgba(255,255,255,0.12); stroke-width: 1; rx: 999px; }
+      .tag-accent { fill: rgba(249,115,22,0.12); stroke: rgba(249,115,22,0.3); stroke-width: 1; rx: 999px; }
+    </style>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1180" height="980" fill="#0d0d0d" />
+  
+  <!-- Diagonal Grid Background Pattern -->
+  <g opacity="0.05">
+    <path d="M-100 0 L1280 1380 M-100 80 L1280 1460 M-100 160 L1280 1540 M-100 240 L1280 1620 M-100 320 L1280 1700 M-100 400 L1280 1780 M-100 480 L1280 1860 M-100 560 L1280 1940 M-100 640 L1280 2020 M-100 720 L1280 2100 M-100 800 L1280 2180" stroke="#ffffff" stroke-width="1" stroke-dasharray="10 5" />
+    <path d="M1280 0 L-100 1380 M1280 80 L-100 1460 M1280 160 L-100 1540 M1280 240 L-100 1620 M1280 320 L-100 1700 M1280 400 L-100 1780 M1280 480 L-100 1860 M1280 560 L-100 1940 M1280 640 L-100 2020 M1280 720 L-100 2100 M1280 800 L-100 2180" stroke="#ffffff" stroke-width="1" stroke-dasharray="10 5" />
+  </g>
+
+  <!-- ==================== COL LEFT: TECH STACK ==================== -->
+  <g id="Tech-Stack-Card">
+    <rect x="20" y="20" width="280" height="600" class="card-bg" />
+    <text x="42" y="65" fill="#ffffff" font-size="34" class="title-font">{ }</text>
+    <text x="42" y="110" fill="#ffffff" font-size="36" class="title-font" letter-spacing="-1">TECH</text>
+    <text x="42" y="145" fill="#ffffff" font-size="36" class="title-font" letter-spacing="-1">STACK</text>
+
+    <!-- Group 1: Automation -->
+    <text x="42" y="205" fill="#aaaaaa" font-size="11" class="body-font" font-weight="600">Automation:</text>
+    <g transform="translate(42, 215)">
+      <!-- n8n tag -->
+      <rect x="0" y="0" width="45" height="22" class="tag-accent" />
+      <text x="12" y="14" fill="#fb923c" font-size="10" class="body-font" font-weight="500">n8n</text>
+      <!-- Puppeteer tag -->
+      <rect x="51" y="0" width="75" height="22" class="tag-accent" />
+      <text x="63" y="14" fill="#fb923c" font-size="10" class="body-font" font-weight="500">Puppeteer</text>
+      <!-- Playwright tag -->
+      <rect x="132" y="0" width="78" height="22" class="tag-accent" />
+      <text x="144" y="14" fill="#fb923c" font-size="10" class="body-font" font-weight="500">Playwright</text>
+      <!-- Chrome Ext tag -->
+      <rect x="0" y="28" width="120" height="22" class="tag-bg" />
+      <text x="12" y="42" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">Chrome Extensions</text>
+    </g>
+
+    <!-- Group 2: Languages -->
+    <text x="42" y="295" fill="#aaaaaa" font-size="11" class="body-font" font-weight="600">Languages &amp; Scripting:</text>
+    <g transform="translate(42, 305)">
+      <rect x="0" y="0" width="55" height="22" class="tag-bg" />
+      <text x="12" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">Python</text>
+      <rect x="61" y="0" width="75" height="22" class="tag-bg" />
+      <text x="73" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">JavaScript</text>
+      <rect x="142" y="0" width="75" height="22" class="tag-bg" />
+      <text x="154" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">TypeScript</text>
+    </g>
+
+    <!-- Group 3: Backend & APIs -->
+    <text x="42" y="365" fill="#aaaaaa" font-size="11" class="body-font" font-weight="600">Backend &amp; APIs:</text>
+    <g transform="translate(42, 375)">
+      <rect x="0" y="0" width="60" height="22" class="tag-bg" />
+      <text x="12" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">Nodejs</text>
+      <rect x="66" y="0" width="70" height="22" class="tag-bg" />
+      <text x="18" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">Expressjs</text>
+      <rect x="142" y="0" width="72" height="22" class="tag-bg" />
+      <text x="154" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">REST APIs</text>
+    </g>
+
+    <!-- Group 4: Tools -->
+    <text x="42" y="435" fill="#aaaaaa" font-size="11" class="body-font" font-weight="600">Tools &amp; Infra:</text>
+    <g transform="translate(42, 445)">
+      <rect x="0" y="0" width="55" height="22" class="tag-bg" />
+      <text x="12" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">Docker</text>
+      <rect x="61" y="0" width="38" height="22" class="tag-bg" />
+      <text x="12" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">Git</text>
+      <rect x="105" y="0" width="62" height="22" class="tag-bg" />
+      <text x="17" y="14" fill="#e0e0e0" font-size="10" class="body-font" font-weight="500">Postman</text>
+    </g>
+
+    <!-- Group 5: Learning -->
+    <text x="42" y="505" fill="#aaaaaa" font-size="11" class="body-font" font-weight="600">Currently Learning:</text>
+    <g transform="translate(42, 515)">
+      <rect x="0" y="0" width="90" height="22" class="tag-accent" />
+      <text x="12" y="14" fill="#fb923c" font-size="10" class="body-font" font-weight="500">n8n Advanced</text>
+      <rect x="96" y="0" width="105" height="22" class="tag-accent" />
+      <text x="108" y="14" fill="#fb923c" font-size="10" class="body-font" font-weight="500">MCP / AI Agents</text>
+    </g>
+  </g>
+
+  <!-- ==================== COL MID: HERO ==================== -->
+  <g id="Hero-Card">
+    <rect x="314" y="20" width="552" height="260" class="card-bg" />
+    
+    <!-- Profile details -->
+    <circle cx="364" cy="70" r="28" fill="#7c3aed" stroke="rgba(124,58,237,0.4)" stroke-width="2" />
+    <text x="357" y="77" fill="#ffffff" font-size="20" class="body-font" font-weight="700">⚡</text>
+    
+    <text x="408" y="65" fill="#ffffff" font-size="19" class="title-font">Variz.</text>
+    <text x="408" y="82" fill="#555555" font-size="11" class="mono-font">@variz_automates</text>
+    <text x="826" y="62" fill="#555555" font-size="15" class="mono-font">自動</text>
+
+    <!-- Word Cycle Title -->
+    <g transform="translate(342, 126)">
+      <text x="0" y="0" fill="#ffffff" font-size="15" class="body-font" font-weight="600">I build Workflows .</text>
+      <!-- Line under word -->
+      <rect x="52" y="4" width="75" height="2" fill="#f97316" rx="2" />
+    </g>
+
+    <!-- Bio -->
+    <text x="342" y="165" fill="#aaaaaa" font-size="13" class="body-font" width="490">
+      <tspan x="342" dy="0">Hello, I'm <tspan fill="#ffffff" font-weight="700">Variz</tspan>! A 21 year old Automation Engineer based in Chandigarh,</tspan>
+      <tspan x="342" dy="20">India. CSE 3rd Year @ Chandigarh University — building bots, workflows &amp;</tspan>
+      <tspan x="342" dy="20">Chrome extensions that make things run themselves.</tspan>
+    </text>
+
+    <!-- Footer of Hero Card -->
+    <line x1="342" y1="222" x2="838" y2="222" stroke="rgba(255,255,255,0.06)" />
+    
+    <text x="342" y="242" fill="#555555" font-size="9.5" class="mono-font" font-style="italic">"Why do programmers prefer dark mode?</text>
+    <text x="342" y="254" fill="#555555" font-size="9.5" class="mono-font" font-style="italic">Because light attracts bugs."</text>
+
+    <!-- Status -->
+    <circle cx="725" cy="242" r="3.5" fill="#22c55e" />
+    <text x="735" y="245" fill="#22c55e" font-size="10.5" class="body-font" font-weight="600">Open to freelance</text>
+    <text x="735" y="259" fill="#555555" font-size="9" class="mono-font">IST 02:41:55 AM</text>
+  </g>
+
+  <!-- ==================== COL MID: DAILY TOOLS ==================== -->
+  <g id="Tools-Card-Container" transform="translate(314, 294)">
+    <!-- Base Card (Invisible wrapper boundary) -->
+    <rect x="0" y="0" width="552" height="326" fill="none" />
+
+    <!-- Dock Panel (Left) -->
+    <g transform="translate(16, 16)">
+      <rect x="0" y="0" width="54" height="294" fill="none" stroke="#888888" stroke-width="1" stroke-opacity="0.1" rx="20" />
+      <rect x="3" y="3" width="48" height="288" fill="#141414" stroke="#242424" stroke-width="1" rx="18" opacity="0.8" />
+      
+      <!-- Dock Icons list (VS Code, v0, etc.) -->
+      <g transform="translate(10, 16)">
+        <!-- VS Code -->
+        <rect x="0" y="0" width="28" height="28" fill="#007ACC" rx="6" />
+        <path d="M6 9 L22 9 L22 19 L6 19 Z" fill="#ffffff" opacity="0.3"/>
+        
+        <!-- v0 -->
+        <rect x="0" y="42" width="28" height="28" fill="#ffffff" rx="6" />
+        <text x="7" y="60" fill="#000000" font-size="12" class="mono-font">v0</text>
+        
+        <!-- dia -->
+        <rect x="0" y="84" width="28" height="28" fill="#f05023" rx="6" />
+        <text x="5" y="102" fill="#ffffff" font-size="11" class="mono-font">dia</text>
+        
+        <!-- motion -->
+        <rect x="0" y="126" width="28" height="28" fill="#000000" rx="6" />
+        <circle cx="14" cy="140" r="8" fill="#ec4899" />
+        
+        <!-- Figma -->
+        <rect x="0" y="168" width="28" height="28" fill="#1e1e1e" rx="6" stroke="#333" />
+        <text x="5" y="186" fill="#f24e1e" font-size="11" class="mono-font">FI</text>
+        
+        <!-- t3 -->
+        <rect x="0" y="210" width="28" height="28" fill="#000000" rx="6" />
+        <text x="5" y="228" fill="#a855f7" font-size="11" class="title-font">T3</text>
+      </g>
+    </g>
+
+    <!-- Daily Tool Stack text panel -->
+    <g transform="translate(86, 32)">
+      <text x="0" y="0" fill="#ffffff" font-size="28" class="title-font">DAILY</text>
+      <text x="0" y="25" fill="#aaaaaa" font-size="16" class="body-font">Tool</text>
+      <text x="0" y="54" fill="#ffffff" font-size="28" class="title-font">STACK.</text>
+    </g>
+
+    <!-- Wave Image box -->
+    <g transform="translate(86, 110)">
+      <rect x="0" y="0" width="168" height="42" fill="#4285f4" rx="14" opacity="0.8" />
+      <path d="M0 21 Q42 10, 84 21 T168 21" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.4" />
+    </g>
+
+    <!-- Spotify Card -->
+    <g transform="translate(86, 166)">
+      <rect x="0" y="0" width="168" height="110" fill="#2d1b69" rx="20" />
+      <text x="14" y="32" fill="#ffffff" font-size="14" class="title-font">SWEET</text>
+      <text x="14" y="94" fill="#1db954" font-size="10" class="mono-font">Fox on the Run</text>
+      
+      <!-- Spotify Play button -->
+      <circle cx="138" cy="82" r="16" fill="rgba(0,0,0,0.4)" stroke="#1db954" stroke-width="1.5" />
+      <path d="M134 76 L145 82 L134 88 Z" fill="#1db954" />
+    </g>
+    <text x="86" y="294" fill="#ffffff" font-size="12" class="body-font" font-weight="700">Fox on the Run</text>
+    <text x="86" y="308" fill="#555555" font-size="10" class="body-font">By: Sweet</text>
+    <text x="228" y="308" fill="#555555" font-size="10" class="mono-font">2016</text>
+
+    <!-- NASA APOD Card -->
+    <g transform="translate(272, 16)">
+      <rect x="0" y="0" width="264" height="136" fill="#111111" stroke="#222222" stroke-width="1" rx="20" />
+      <!-- Starry effect mockup -->
+      <circle cx="45" cy="35" r="1.5" fill="#ffffff" />
+      <circle cx="120" cy="85" r="1" fill="#ffffff" />
+      <circle cx="180" cy="45" r="2" fill="#ffffff" opacity="0.7" />
+      <circle cx="210" cy="110" r="1.5" fill="#ffffff" />
+      <path d="M 0 100 C 60 80, 150 120, 264 90 L 264 136 L 0 136 Z" fill="rgba(255,255,255,0.04)" />
+      
+      <text x="15" y="112" fill="#888888" font-size="9" class="mono-font">from NASA: 2017-04-15</text>
+      <text x="15" y="123" fill="#555555" font-size="8.5" class="mono-font">Stephanie Ziyi Ye</text>
+    </g>
+
+    <!-- Anime / Naruto quote card -->
+    <g transform="translate(272, 166)">
+      <rect x="0" y="0" width="264" height="126" fill="#1a0533" rx="20" />
+      <text x="14" y="35" fill="rgba(255,255,255,0.7)" font-size="14" class="title-font">Naruto Quote</text>
+      
+      <!-- Quote text -->
+      <text x="14" y="65" fill="#ffffff" font-size="9.5" class="mono-font" font-style="italic">
+        <tspan x="14" dy="0">"Hard work is worthless for</tspan>
+        <tspan x="14" dy="16">those that don't believe in</tspan>
+        <tspan x="14" dy="16">themselves."</tspan>
+      </text>
+      <text x="14" y="112" fill="#ea4b35" font-size="9.5" class="body-font" font-weight="700">— Naruto</text>
+    </g>
+  </g>
+
+  <!-- ==================== COL RIGHT: LINKS ==================== -->
+  <g id="Links-Card">
+    <rect x="880" y="20" width="280" height="110" class="card-bg" />
+    <text x="900" y="60" fill="#ffffff" font-size="30" class="title-font" letter-spacing="-1">LIN</text>
+    <text x="900" y="86" fill="#ffffff" font-size="30" class="title-font" letter-spacing="-1">KS.</text>
+
+    <!-- Social Button Links Grid -->
+    <g transform="translate(965, 34)">
+      <!-- GitHub button -->
+      <rect x="0" y="0" width="40" height="32" fill="#1e1e1e" stroke="#2e2e2e" rx="8" />
+      <path d="M20 6 C15.5 6, 12 9.5, 12 14 C12 17.5, 14.2 20.6, 17.5 21.8" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none" />
+      
+      <!-- X / Twitter button -->
+      <rect x="48" y="0" width="40" height="32" fill="#1e1e1e" stroke="#2e2e2e" rx="8" />
+      <text x="63" y="20" fill="#ffffff" font-size="13" class="mono-font">X</text>
+
+      <!-- Email button -->
+      <rect x="96" y="0" width="40" height="32" fill="#1e1e1e" stroke="#2e2e2e" rx="8" />
+      <path d="M106 12 L126 12 L126 22 L106 22 Z M106 12 L116 17.5 L126 12" stroke="#ffffff" stroke-width="1.2" fill="none" />
+
+      <!-- Discord button -->
+      <rect x="0" y="40" width="40" height="32" fill="#1e1e1e" stroke="#2e2e2e" rx="8" />
+      <circle cx="16" cy="56" r="3" fill="#ffffff" />
+      <circle cx="24" cy="56" r="3" fill="#ffffff" />
+
+      <!-- LinkedIn button -->
+      <rect x="48" y="40" width="40" height="32" fill="#1e1e1e" stroke="#2e2e2e" rx="8" />
+      <text x="59" y="60" fill="#ffffff" font-size="11" class="title-font">in</text>
+    </g>
+  </g>
+
+  <!-- ==================== COL RIGHT: PROJECTS ==================== -->
+  <g id="Projects-Card">
+    <rect x="880" y="144" width="280" height="476" class="card-bg" fill="url(#gradient-purple)" />
+    <!-- Gradient definition -->
+    <defs>
+      <linearGradient id="gradient-purple" x1="880" y1="144" x2="1160" y2="620" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#7c3aed" />
+        <stop offset="100%" stop-color="#4c1d95" />
+      </linearGradient>
+    </defs>
+    
+    <!-- Concentric Ripple Mockup lines -->
+    <circle cx="1020" cy="382" r="100" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" />
+    <circle cx="1020" cy="382" r="140" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" />
+    <circle cx="1020" cy="382" r="180" stroke="#ffffff" stroke-opacity="0.04" stroke-width="2" />
+
+    <!-- Cog Settings Icon -->
+    <g transform="translate(902, 170) scale(1.5)">
+      <circle cx="12" cy="12" r="3" stroke="#ffffff" stroke-width="2" fill="none" />
+      <path d="M12 2 L12 5 M12 19 L12 22 M2 12 L5 12 M19 12 L22 12 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    </g>
+
+    <!-- Large Titles -->
+    <text x="902" y="270" fill="#ffffff" font-size="34" class="title-font" letter-spacing="-1">PROJECT</text>
+    <text x="902" y="305" fill="#ffffff" font-size="34" class="title-font" letter-spacing="-1">SSS</text>
+
+    <!-- Japanese Characters -->
+    <text x="1118" y="550" fill="rgba(255,255,255,0.35)" font-size="18" class="mono-font">工</text>
+    <text x="1118" y="574" fill="rgba(255,255,255,0.35)" font-size="18" class="mono-font">芸</text>
+  </g>
+
+  <!-- ==================== WAVES DIVIDER ==================== -->
+  <g id="Waves-Divider" transform="translate(0, 650)">
+    <!-- Wave pattern line repeating -->
+    <path d="M0 16 C 180 0, 360 32, 540 16 S 900 0, 1080 16 S 1260 32, 1440 16" stroke="rgba(255,255,255,0.07)" stroke-width="2.5" fill="none" />
+  </g>
+
+  <!-- ==================== UNDER GRID CARDS ==================== -->
+  <!-- Music spotify banner -->
+  <g id="Bottom-Spotify-Card" transform="translate(20, 696)">
+    <rect x="0" y="0" width="380" height="88" fill="#141414" stroke="#242424" stroke-width="1" rx="18" />
+    <rect x="16" y="16" width="56" height="56" fill="#1db954" rx="8" />
+    <text x="34" y="50" fill="#ffffff" font-size="20">🎵</text>
+    
+    <text x="86" y="40" fill="#ffffff" font-size="14" class="body-font" font-weight="700">Blinding Lights</text>
+    <text x="86" y="58" fill="#555555" font-size="11" class="mono-font">By: The Weeknd · 2019</text>
+    
+    <!-- Play button link -->
+    <circle cx="340" cy="44" r="16" fill="rgba(29,185,84,0.15)" stroke="rgba(29,185,84,0.3)" stroke-width="1" />
+    <path d="M336 38 L347 44 L336 50 Z" fill="#1db954" />
+  </g>
+
+  <!-- Anime quote bottom card -->
+  <g id="Bottom-Quote-Card" transform="translate(20, 804)">
+    <rect x="0" y="0" width="320" height="120" fill="#141414" stroke="#242424" stroke-width="1" rx="18" />
+    <!-- Gradient background mockup -->
+    <rect x="2" y="2" width="316" height="116" fill="url(#quote-gradient)" rx="16" />
+    <defs>
+      <linearGradient id="quote-gradient" x1="0" y1="0" x2="320" y2="120" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1a0533" />
+        <stop offset="50%" stop-color="#2d1b69" />
+        <stop offset="100%" stop-color="#0f1a40" />
+      </linearGradient>
+    </defs>
+    
+    <text x="14" y="34" fill="#ffffff" font-size="18" class="body-font" font-weight="700">⚡</text>
+    <text x="14" y="65" fill="rgba(255,255,255,0.85)" font-size="10" class="mono-font" font-style="italic">
+      <tspan x="14" dy="0">"Hard work is worthless for those that</tspan>
+      <tspan x="14" dy="16">don't believe in themselves." — Naruto</tspan>
+    </text>
+  </g>
+
+  <!-- ==================== FOOTER ==================== -->
+  <g id="Footer" transform="translate(0, 940)">
+    <text x="590" y="0" fill="#555555" font-size="11" class="mono-font" text-anchor="middle">automate everything. ⚡</text>
+  </g>
+
+</svg>
