@@ -16,7 +16,7 @@ export function NasaCard() {
         } else {
           setLoading(false);
         }
-      } catch (e) {
+      } catch {
         setLoading(false);
       }
     }

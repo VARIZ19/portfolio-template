@@ -1,16 +1,23 @@
-# React + Vite
+# Varij Singh — automation portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React and Vite portfolio featuring five automation workflow case studies. Each case study explains its trigger, processing steps, output, and tools. The examples are illustrative descriptions based on the projects listed in the original portfolio.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm ci
+npm run dev
+```
 
-## React Compiler
+## Verify
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm run lint
+npm run build
+```
 
-## Expanding the Oxlint configuration
+## Add evidence to a case study
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The `projects` array in `src/App.jsx` contains the five showcased workflows. Update the descriptions to match the implemented workflows, then add a short screen recording or redacted screenshot, one safe sample input and output, and a verified result. Link to a project-specific repository only when one is public. Keep client data, credentials, and private workflow URLs out of public assets.
+
+The contact buttons link to the verified GitHub profile. Replace them with a preferred public contact method when its address is confirmed.

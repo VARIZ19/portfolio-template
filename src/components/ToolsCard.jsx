@@ -25,7 +25,7 @@ export function ToolsCard() {
         } else {
           setNasaLoading(false);
         }
-      } catch (e) {
+      } catch {
         setNasaLoading(false);
       }
     }
